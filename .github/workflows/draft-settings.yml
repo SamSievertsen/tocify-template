@@ -2,7 +2,10 @@ name: Draft my settings
 
 # Reads your research description and journals in my-digest.md, drafts everything else,
 # checks every journal and search against PubMed, and opens a pull request for you to
-# review. Nothing changes until you merge it. You can run this again any time.
+# review. Nothing changes until you merge it.
+#
+# Running it again later redrafts your sections and keywords from scratch. Use it for a
+# fresh start, not for small tweaks (edit my-digest.md directly for those).
 
 on:
   workflow_dispatch:

@@ -5,6 +5,11 @@ against your research interests, and publishes the results to your own website.
 
 Setup takes about 15 minutes in your web browser.
 
+> **Keep these directions open the whole time.** Open every link below in a new tab:
+> right-click it and choose **Open link in new tab** (or Ctrl+click; Cmd+click on a Mac).
+> That way this page stays put while you work in the other tab. If you do lose it, your
+> own copy shows these same directions on its front page.
+
 ---
 
 ## Before you start
@@ -18,8 +23,8 @@ You need two free accounts:
 1. Go to <https://openrouter.ai> and click **Sign in**. Signing in with Google or GitHub is fastest.
 2. Click your profile picture (top right), then **Keys**.
 3. Click **Create Key**. Name it `tocify`. Leave the credit limit blank. Click **Create**.
-4. **Copy the key and paste it somewhere safe** (it starts with `sk-or-v1-`). OpenRouter *only shows it once*. Paste
-   it somewhere safe, like a note, for the next step.
+4. **Copy the key** (it starts with `sk-or-v1-`) and paste it somewhere safe, like a note,
+   for Step 2. OpenRouter *only shows it once*.
 
 ---
 
@@ -29,12 +34,27 @@ Do these in order:
 
 ### Step 1. Make your own copy of the repository
 
-1. Open <https://github.com/SamSievertsen/tocify-template>.
-2. Click the green **Use this template** button, then **Create a new repository**.
-3. Repository name: `tocify`. Leave it **Public**.
-4. Click **Create repository**.
+1. Right-click this link and open it in a new tab:
+   <https://github.com/new?template_name=tocify-template&template_owner=SamSievertsen>
 
-You are now in your own copy. Everything below happens here
+   (Or, at the top of this page, click the green **Use this template** button, then
+   **Create a new repository**.)
+2. You'll see a form with a lot of fields. **Fill in exactly two things** and leave
+   everything else as it is:
+
+   | Field | What to do |
+   |---|---|
+   | **Repository name** | Type `tocify` |
+   | **Visibility** (Public / Private) | Choose **Public**. The free website needs it |
+   | Owner | Leave it. It's already you |
+   | Include all branches | Leave it unticked |
+   | Description | Leave it blank |
+   | Anything about a README, .gitignore, license, or configuration | Leave it. Your copy already has these |
+   | Jumpstart your project with Copilot | Leave it blank |
+
+3. Click **Create repository**.
+
+You are now in your own copy. Everything below happens here.
 
 ### Step 2. Add your OpenRouter key
 
@@ -45,7 +65,7 @@ You are now in your own copy. Everything below happens here
 5. Secret: paste your OpenRouter key that you stored earlier.
 6. Click **Add secret**.
 
-Your key now stays private! 
+Your key now stays private!
 
 ### Step 3. Let your digest save its work
 
@@ -85,8 +105,11 @@ There is no save button. It applies straight away :)
    sections, keywords, and PubMed searches. Every journal and search has already been
    checked against PubMed.
 2. Happy with it? Click **Conversation**, then **Merge pull request**, then **Confirm merge**.
+3. Not happy with it? Click **Close pull request** at the bottom instead. Nothing changes.
 
-You can change anything later by editing `my-digest.md`, or run Draft my settings again.
+You can change anything later by editing `my-digest.md`. Running **Draft my settings**
+again redrafts your sections and keywords from scratch, so save it for a fresh start, not
+small tweaks.
 
 ### Step 8. Check everything
 
@@ -111,7 +134,7 @@ You can change anything later by editing `my-digest.md`, or run Draft my setting
 effect right away, run **Weekly digest** in actions manually. Otherwise whatever you change will
 apply the next Monday.
 
-**Too many papers in a section?** Raise its `Minimum score`, say from 0.6 to 0.7 to be more 
+**Too many papers in a section?** Raise its `Minimum score`, say from 0.6 to 0.7 to be more
 selective.
 
 **Too few?** Lower it, or add keywords to that section.
@@ -141,3 +164,6 @@ score as *worth opening* and nothing more.
 
 Built on [tocify](https://github.com/voytek/tocify) by Bradley Voytek, inspired by work by
 [Renee (Hui Xin) Ng](https://github.com/nghuixin). Maintained by Sam Sievertsen.
+
+Free to use, copy, and change: released into the public domain under the
+[Unlicense](LICENSE), the same license as the original tocify. Your copy inherits it.
