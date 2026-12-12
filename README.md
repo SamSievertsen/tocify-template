@@ -5,7 +5,7 @@ against your research interests, and publishes the results to your own website.
 
 Setup takes about 15 minutes in your web browser.
 
-> **Keep these directions open the whole time.** Open every link below in a new tab:
+> **Keep these directions open the whole time.** Open each link below in a new tab:
 > right-click it and choose **Open link in new tab** (or Ctrl+click; Cmd+click on a Mac).
 > That way this page stays put while you work in the other tab. If you do lose it, your
 > own copy shows these same directions on its front page.
@@ -24,7 +24,7 @@ You need two free accounts:
 2. Click your profile picture (top right), then **Keys**.
 3. Click **Create Key**. Name it `tocify`. Leave the credit limit blank. Click **Create**.
 4. **Copy the key** (it starts with `sk-or-v1-`) and paste it somewhere safe, like a note,
-   for Step 2. OpenRouter *only shows it once*.
+   for Step 2. OpenRouter *only shows it once*, so make sure you save it!
 
 ---
 
@@ -39,8 +39,8 @@ Do these in order:
 
    (Or, at the top of this page, click the green **Use this template** button, then
    **Create a new repository**.)
-2. You'll see a form with a lot of fields. **Fill in exactly two things** and leave
-   everything else as it is:
+2. You'll see a form with a lot of fields. **Fill in two things** and leave
+   everything else as it is, described below:
 
    | Field | What to do |
    |---|---|
