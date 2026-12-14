@@ -21,9 +21,22 @@ You need two free accounts:
 **2. An OpenRouter key.** This lets your digest use a free AI model.
 
 1. Go to <https://openrouter.ai> and click **Sign in**. Signing in with Google or GitHub is fastest.
-2. Click your profile picture (top right), then **Keys**.
-3. Click **Create Key**. Name it `tocify`. Leave the credit limit blank. Click **Create**.
-4. **Copy the key** (it starts with `sk-or-v1-`) and paste it somewhere safe, like a note,
+2. New accounts get a short welcome first:
+   - If it shows you a key right away, don't use it. You'll make one with the right settings below.
+   - If it asks for a credit card, click **I'll do this later**. The free models don't need one.
+   - If it asks how you heard about OpenRouter, pick anything.
+   - Click **Go to dashboard**.
+3. Click your profile picture (top right), then **Keys**.
+4. Click the purple **New key** button (top right). Fill in three fields:
+
+   | Field | What to do |
+   |---|---|
+   | **Name** | Type `tocify` |
+   | **Expiration** | Choose **No expiration**. A key that expires stops your digest without warning |
+   | **Credit limit** | Leave it blank (no limit). The free models cost nothing, so there is nothing to limit |
+
+   Click **Create**.
+5. **Copy the key** (it starts with `sk-or-v1-`) and paste it somewhere safe, like a note,
    for Step 2. OpenRouter *only shows it once*, so make sure you save it!
 
 ---
@@ -60,7 +73,7 @@ You are now in your own copy. Everything below happens here.
 
 1. Click **Settings** (the gear icon at the top of your repository in the far right).
 2. In the left sidebar, click **Secrets and variables**, then **Actions**.
-3. Click the green **New repository secret**.
+3. Stay on the **Secrets** tab (not **Variables**) and click the green **New repository secret**.
 4. Name it: `OPENROUTER_API_KEY` (exactly this, capitals and underscores - you can just copy paste the name).
 5. Secret: paste your OpenRouter key that you stored earlier.
 6. Click **Add secret**.

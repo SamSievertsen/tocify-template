@@ -13,4 +13,8 @@ permissions:
 jobs:
   check:
     uses: SamSievertsen/tocify-engine/.github/workflows/setup-check.yml@v1
-    secrets: inherit
+    # Passed by name: "secrets: inherit" only works inside one account or organization,
+    # and the engine lives in SamSievertsen's account.
+    secrets:
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
