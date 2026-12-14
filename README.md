@@ -166,4 +166,4 @@ Built on [tocify](https://github.com/voytek/tocify) by Bradley Voytek, inspired 
 [Renee (Hui Xin) Ng](https://github.com/nghuixin). Maintained by Sam Sievertsen.
 
 Free to use, copy, and change: released into the public domain under the
-[Unlicense](LICENSE), the same license as the original tocify. Your copy inherits it.
+[Unlicense](LICENSE), the same license as the original tocify.
